@@ -1,0 +1,7 @@
+{
+  "name": "Pocket FM FaceSwap",
+  "description": "Personalize your Pocket FM experience by swapping your face with characters in the episode. Immerse yourself in the story like never before.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
